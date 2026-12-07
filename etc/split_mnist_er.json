@@ -1,0 +1,51 @@
+{
+  "optimizer": "adam",
+  "lr": 0.01,
+  "lr_list": [0.01, 0.01],
+  "epochs": 2,
+  "reduced_bias": false,
+  "beta": 1,
+  "in_beta_ratio": 0,
+  "neg_input_beta": false,
+  "dimensions": [125],
+
+  "cost": "squared_error",
+  "in_cost": "squared_error",
+  "input_target": false,
+  "damage_frac": 0,
+
+  "cl_strat": "ER",
+  "replay_mem_size": 512,
+  "replay_size_increase": 1,
+  "replay_size_ratio": 1,
+
+  "nonlinearity": "tanh",
+  "input_act": false,
+  "no_output_act": false,
+
+  "w_init_type": "uniform",
+  "w_init_var": "xavier",
+  "feature_extraction": "none",
+  "inter_type": "dense",
+  "self_type": "none",
+  "archi_type": "layered",
+  "in_type": [
+    "ext",
+    "first"
+  ],
+  "out_type": [
+    "int",
+    "last"
+  ],
+
+  "dt": 0.1,
+  "n_relax": 250,
+  "nudge_n_relax": 50,
+  "relax_tol": 0.001,
+
+  "dataset": "split_mnist",
+  "data_frac": 1,
+  "batch_size": 256,
+  "std": 0.5,
+  "mean": 0.5
+}

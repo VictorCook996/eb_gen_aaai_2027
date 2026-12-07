@@ -1,0 +1,56 @@
+{
+  "_comment": "non-eb_gen_replay_sweep/groups/MNIST_GEN",
+  "optimizer": "adam",
+  "lr": 0.01,
+  "lr_list": [0.01, 0.01],
+  "epochs": 2,
+  "reduced_bias": false,
+  "beta": 1,
+  "in_beta_ratio": 0,
+  "neg_input_beta": false,
+  "dimensions": [512],
+
+  "cost": "squared_error",
+  "in_cost": "squared_error",
+  "input_target": false,
+  "damage_frac": 0,
+
+  "cl_strat": "GEN",
+  "gen_chain_len": 1,
+  "gen_eq_outputs": false,
+  "gen_n_relax": 500,
+  "gen_relax_tol": -1,
+
+  "replay_size_increase": 1,
+  "replay_size_ratio": [1, 2, 2, 2],
+
+  "nonlinearity": "tanh",
+  "input_act": false,
+  "no_output_act": false,
+
+  "w_init_type": "uniform",
+  "w_init_var": "xavier",
+  "feature_extraction": "none",
+  "inter_type": "dense",
+  "self_type": "none",
+  "archi_type": "layered",
+  "in_type": [
+    "ext",
+    "first"
+  ],
+  "out_type": [
+    "int",
+    "last"
+  ],
+
+  "dt": 0.1,
+  "n_relax": 250,
+  "nudge_n_relax": 50,
+  "relax_tol": 0.001,
+
+  "dataset": "split_mnist",
+  "data_frac": 1,
+  "batch_size": 256,
+  "std": 0.5,
+  "mean": 0.5
+}

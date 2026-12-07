@@ -1,0 +1,17 @@
+# Optional extras.
+-r requirements.txt
+
+# Pretty config printing (lib/config.py falls back gracefully).
+rich==15.0.0
+
+# Weights & Biases logging (--wandb).
+wandb==0.31.0
+
+# Ray Tune sweeps (Logger "ray" mode).
+ray==2.59.0
+
+# Visualization / extra metrics modules.
+matplotlib==3.11.2
+scikit-learn==1.9.1
+pillow==13.0.0
+tqdm==4.70.1
