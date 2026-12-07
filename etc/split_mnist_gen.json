@@ -51,6 +51,6 @@
   "dataset": "split_mnist",
   "data_frac": 1,
   "batch_size": 256,
-  "std": 0.5,
-  "mean": 0.5
+  "std": 1.0,
+  "mean": 0.0
 }

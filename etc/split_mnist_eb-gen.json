@@ -7,7 +7,7 @@
   "reduced_bias": true,
   "beta": 1,
   "in_beta_ratio": 1.0,
-  "neg_input_beta": false,
+  "neg_input_beta": true,
   "dimensions": [125],
 
   "cost": "squared_error",
@@ -49,6 +49,6 @@
   "dataset": "split_mnist",
   "data_frac": 1,
   "batch_size": 256,
-  "std": 0.5,
-  "mean": 0.5
+  "std": 1.0,
+  "mean": 0.0
 }

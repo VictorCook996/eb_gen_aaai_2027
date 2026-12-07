@@ -8,7 +8,7 @@
   "lr": 0.001,
   "lr_list": [0.001, 0.001],
   "beta": 1,
-  "in_beta_ratio": 1.0,
+  "in_beta_ratio": 0.0,
   "reduced_bias": true,
   "neg_input_beta": false,
   "input_target": false,
