@@ -33,28 +33,6 @@ from .cifar10 import (
     create_split_cifar10_loaders,
 )
 
-from .tiny_imagenet import (
-    get_tiny_imagenet_datasets,
-    get_split_tiny_imagenet_datasets,
-    create_tiny_imagenet_loaders,
-    create_split_tiny_imagenet_loaders,
-)
-
-from .imagenet import (
-    create_imagenet_loaders,
-    create_split_imagenet_loaders,
-    )
-
-from .pre_upscaling_datasets import (
-    get_cifar10_datasets_upscaled,
-    get_cifar100_datasets_upscaled,
-    get_split_cifar10_datasets_upscaled,
-    get_split_cifar100_datasets_upscaled,
-    create_cifar10_loaders_upscaled,
-    create_cifar100_loaders_upscaled,
-    create_split_cifar10_loaders_upscaled,
-    create_split_cifar100_loaders_upscaled
-    )
 
 
 
