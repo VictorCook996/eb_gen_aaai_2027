@@ -5,7 +5,7 @@
   "n_relax": 500,
   "relax_tol": 0.001,
   "nudge_n_relax": 50,
-  "epochs": 10,
+  "epochs": 2,
   "lr": 0.001,
   "beta": 1,
   "in_beta_ratio": 1.0,
